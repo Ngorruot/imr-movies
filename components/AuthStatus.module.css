@@ -1,0 +1,60 @@
+/*
+ * Author: kwan
+ * Date: December 4, 2026
+ * Description:
+ * This stylesheet styles the log-in status shown in the navbar.
+ * Its inputs are the class names used in AuthStatus.js.
+ * It lays out the email, role badge and buttons in one row,
+ * and uses the same blue accent as the rest of the website.
+ * The output is a compact status area that wraps on narrow screens.
+ */
+
+/* Layout of the signed-in status */
+.status {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.email {
+  color: #cbd5e1;
+  overflow-wrap: anywhere;
+}
+
+/* Role badges */
+.adminBadge,
+.viewerBadge {
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.adminBadge {
+  background-color: #2563eb;
+  color: white;
+}
+
+.viewerBadge {
+  background-color: #334155;
+  color: #e2e8f0;
+}
+
+/* Buttons and links */
+.logInLink,
+.logOutButton {
+  border: 1px solid #60a5fa;
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-size: 14px;
+  color: white;
+  background: transparent;
+  cursor: pointer;
+}
+
+.logInLink:hover,
+.logOutButton:hover {
+  background-color: #1e3a8a;
+}

@@ -1,69 +1,34 @@
-import Image from "next/image";
-import styles from "./page.module.css";
 
+/*
+ * Author: Ngor
+ * Date: December 4, 2026
+ * Description:
+ * This file creates the homepage for the IMR website.
+ * It uses the movies stored in the Supabase database as input data.
+ * It shows them through the MovieCollection component.
+ * It organizes the welcome section and movie collection.
+ * The output is the main movie listing page.
+ *
+ * Updated by kwan, December 4, 2026:
+ * replaced the temporary movie array with live data from Supabase.
+ */
+
+import MovieCollection from "../components/MovieCollection";
+
+// Homepage component
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>
-            To get started, edit the{" "}
-            <code className={styles.code}>page.js</code> file.
-          </h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+    <>
+      <section className="hero">
+        <p className="hero-label">INTERNET MOVIES RENTAL</p>
+        <h1>Movie Management Portal</h1>
+        <p>Browse and manage the IMR movie collection.</p>
+        <a href="#movies" className="hero-button">
+          Browse Movies
+        </a>
+      </section>
+
+      <MovieCollection />
+    </>
   );
 }
