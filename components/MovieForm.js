@@ -16,7 +16,7 @@ import { useContext, useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { AuthContext } from "./AuthProvider";
-import { movieFormSchema, toMovie } from "@/schemas/movie";
+import { movieFormSchema, toMovie } from "@/schemas/movies";
 import styles from "./MovieForm.module.css";
 
 export default function MovieForm({ movie = null, onSave, onCancel }) {

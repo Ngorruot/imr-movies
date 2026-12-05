@@ -148,6 +148,42 @@ a {
   background-color: #f8fafc;
 }
 
+/* Admin buttons in the movie table (added by Zain Ahmed) */
+.action-cell {
+  white-space: nowrap;
+}
+
+.action-button {
+  background: white;
+  color: #2563eb;
+  border: 1px solid #2563eb;
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+.action-button:hover {
+  background-color: #eff6ff;
+}
+
+.delete-button {
+  color: #b91c1c;
+  border-color: #b91c1c;
+}
+
+.delete-button:hover {
+  background-color: #fef2f2;
+}
+
+.action-button:disabled {
+  color: #94a3b8;
+  border-color: #94a3b8;
+  background: white;
+  cursor: default;
+}
+
 /* Footer */
 .footer {
   background-color: #0f172a;
