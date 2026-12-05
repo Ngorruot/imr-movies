@@ -1,69 +1,65 @@
-import Image from "next/image";
-import styles from "./page.module.css";
 
+/*
+ * Author: Ngor
+ * Date: December 4, 2026
+ * Description:
+ * This file creates the homepage for the IMR website.
+ * It uses temporary movie objects as input data.
+ * It passes the movie data to the MovieList component.
+ * It organizes the welcome section and movie collection.
+ * The output is the main movie listing page.
+ */
+
+import MovieList from "../components/MovieList";
+
+// Temporary movie data for frontend testing
+const movies = [
+  {
+    id: 1,
+    title: "Interstellar",
+    actors: ["Matthew McConaughey", "Anne Hathaway"],
+    release_year: 2014,
+  },
+  {
+    id: 2,
+    title: "Inception",
+    actors: ["Leonardo DiCaprio", "Tom Hardy"],
+    release_year: 2010,
+  },
+  {
+    id: 3,
+    title: "The Dark Knight",
+    actors: ["Christian Bale", "Heath Ledger"],
+    release_year: 2008,
+  },
+  {
+    id: 4,
+    title: "Black Panther",
+    actors: ["Chadwick Boseman", "Michael B. Jordan"],
+    release_year: 2018,
+  },
+  {
+    id: 5,
+    title: "The Matrix",
+    actors: ["Keanu Reeves", "Laurence Fishburne"],
+    release_year: 1999,
+  },
+];
+
+// Homepage component
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>
-            To get started, edit the{" "}
-            <code className={styles.code}>page.js</code> file.
-          </h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+    <>
+      <section className="hero">
+        <p className="hero-label">INTERNET MOVIES RENTAL</p>
+        <h1>Movie Management Portal</h1>
+        <p>Browse and manage the IMR movie collection.</p>
+        <a href="#movies" className="hero-button">
+          Browse Movies
+        </a>
+      </section>
+
+      <MovieList movies={movies} />
+    </>
   );
 }
