@@ -1,0 +1,103 @@
+/*
+ * Author: Zain Ahmed
+ * Date: December 4, 2026
+ * Description:
+ * This stylesheet styles the add and edit movie form.
+ * Its inputs are the class names used in components/MovieForm.js.
+ * It puts the form in a white card lined up with the movie table,
+ * and reuses the website's dark blue and bright blue colours.
+ * The output is a simple form that fits on phones and desktops.
+ */
+
+/* Card that holds the form, lined up with the movie section */
+.card {
+  max-width: 1150px;
+  margin: 40px auto 0;
+  width: calc(100% - 50px);
+  padding: 30px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.card h2 {
+  font-size: 24px;
+  margin-bottom: 18px;
+}
+
+/* Form fields */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 600px;
+}
+
+.form label {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.form input {
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.form input:focus {
+  outline: 2px solid #2563eb;
+  border-color: #2563eb;
+}
+
+/* Messages */
+.error {
+  color: #b91c1c;
+  font-size: 14px;
+  margin: -6px 0 8px;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 22px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #1d4ed8;
+}
+
+.secondaryButton {
+  background: white;
+  color: #2563eb;
+  border: 1px solid #2563eb;
+  border-radius: 6px;
+  padding: 11px 22px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.secondaryButton:hover {
+  background-color: #eff6ff;
+}
+
+.button:disabled,
+.secondaryButton:disabled {
+  background-color: #94a3b8;
+  color: white;
+  border-color: #94a3b8;
+  cursor: default;
+}
