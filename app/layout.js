@@ -8,11 +8,15 @@
  * It imports the navbar, footer and global stylesheet.
  * It places the page content between the navbar and footer.
  * The output is a consistent layout across the website.
+ *
+ * Updated by kwan, December 4, 2026:
+ * wrapped the site in AuthProvider so every page knows who is signed in.
  */
 
 import "./globals.css";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
+import AuthProvider from "../components/AuthProvider";
 
 // Website metadata
 export const metadata = {
@@ -25,9 +29,11 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body>
-        <Navbar />
-        <main>{children}</main>
-        <Footer />
+        <AuthProvider>
+          <Navbar />
+          <main>{children}</main>
+          <Footer />
+        </AuthProvider>
       </body>
     </html>
   );

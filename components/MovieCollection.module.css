@@ -1,0 +1,24 @@
+/*
+ * Author: kwan
+ * Date: December 4, 2026
+ * Description:
+ * This stylesheet styles the messages shown above the movie table.
+ * Its inputs are the class names used in MovieCollection.js.
+ * It lines the messages up with the movie section and gives errors a red colour.
+ * Loading, admin-mode and connection messages all share the same base style.
+ * The output is clear status text that matches the rest of the page.
+ */
+
+/* Base message, aligned with the movie section */
+.message {
+  max-width: 1200px;
+  margin: 25px auto -25px;
+  padding: 12px 25px;
+  color: #1e3a8a;
+  font-weight: bold;
+}
+
+/* Error messages */
+.error {
+  color: #b91c1c;
+}
